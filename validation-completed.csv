@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Post-Implementation Pulse Width Timing (100 MHz Clock),WPWS >= 0.000 ns and 0 failing endpoints,WPWS = 4.500 ns and TPWS = 0.000 ns (0 failing endpoints),PASS,Verified in Vivado Design Timing Summary after applying timing_constraints.xdc
+T02,FPGA Resource & Power Verification (Spartan-7),Minimal LUT/FF footprint and clean routing without congestion,2 LUTs 1 FF 6 IOBs used; 0 failed routes; Total Power 0.071 W,PASS,Verified in Vivado Project Summary and Implementation Device Layout
+T03,Full Implementation & Bitstream Flow Completion,Clean synthesis implementation and bitstream generation,write_bitstream Complete with zero critical errors,PASS,Verified in Vivado Design Runs and Bitstream Generation log
